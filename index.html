@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>biker-zone</title>
+    <!-- tailwind cdn link -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- daisy-ui cdn link -->
+    <link href="https://cdn.jsdelivr.net/npm/daisyui@5" rel="stylesheet" type="text/css" />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <!-- font awesome cdn-->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+    <!-- css style -->
+    <style type="text/tailwindcss">
+        @theme {
+        --color-clifford: #da373d;
+      }
+      .banner-bg{
+        background-color: #264653;
+      }
+      .btn-primary{
+        background-color: #E76F51;
+        color: white;
+      }
+    </style>
+</head>
+
+<body>
+    <!-- header section -->
+    <header class="md:container mx-auto banner-bg">
+        <div class="navbar navbar py-10 px-5 md:px-16 lg:px-24">
+            <div class="navbar-start">
+                <a class="text-2xl font-bold uppercase"><span class="text-white">Biker</span> <span
+                        class="text-[#E76F51]">Zone</span></a>
+            </div>
+
+            <div class="navbar-center hidden lg:flex">
+                <ul class="menu menu-horizontal px-1 font-semibold">
+                    <li><a>Home</a></li>
+                    <li><a>Shop</a></li>
+                    <li><a>News</a></li>
+                    <li><a>Contact</a></li>
+                </ul>
+            </div>
+
+            <div class="navbar-end">
+                <a class="btn btn-primary hidden lg:flex px-8">Login</a>
+
+                <div class="dropdown dropdown-end">
+                    <div tabindex="0" role="button" class="btn btn-ghost lg:hidden">
+                        <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24"
+                            stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                d="M4 6h16M4 12h16m-7 6h7" />
+                        </svg>
+                    </div>
+                    <ul tabindex="0"
+                        class="menu menu-sm dropdown-content bg-base-100 rounded-box z-50 mt-3 w-52 p-4 shadow-lg ring-1 ring-black/5">
+                        <li><a>Home</a></li>
+                        <li><a>Shop</a></li>
+                        <li><a>News</a></li>
+                        <li><a>Contact</a></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <!-- banner section start here -->
+        <section class="w-11/12 mx-auto md:px-20 lg:px-24">
+            <div class="hero">
+                <div class="hero-content flex flex-col lg:flex-row-reverse">
+                    <div><img class="lg:p-10 rounded-lg w-full flex-1" src="./images/others/honda.png" /></div>
+                    <div class="w-full flex-1 justify-center items-center">
+                        <p class="text-white font-light">Computer-controlled digital transistorized with electronic
+                            advance</p>
+                        <h1 class="text-5xl font-bold text-white">Honda CBR 300R</h1>
+                        <p class="py-6 text-white font-light">
+                            Amet minim mollit non deserunt ullamco est sit aliqua dolor do amet sint. Velit officia
+                            consequat duis enim velit mollit. Exercitation veniam consequat sunt nostrud amet.
+                        </p>
+                        <button class="btn btn-primary px-10 border-none outline-none">Purchase</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </header>
+    <!-- main section -->
+    <main class="container mx-auto">
+        <section>
+            <!-- Featured Bikes section start here -->
+            <div class="mt-20 flex flex-col justify-center items-center">
+                <h2 class="text-2xl lg:text-5xl font-semibold">Featured Bikes In This Year</h2>
+                <p class="font-semibold mt-3 text-red-500">Best bike collection</p>
+                <hr class="w-[80px] text-red-500">
+            </div>
+            <div class="w-11/12 mx-auto mt-20">
+                <div class="flex flex-col lg:flex-row lg:justify-around items-center gap-10 lg:gap-0">
+                    <img src="./images/others/feature-bike.png" alt="">
+                    <img src="./images/others/feature-bike.png" alt="">
+                    <img src="./images/others/feature-bike.png" alt="">
+                </div>
+            </div>
+        </section>
+
+        <!-- latest News section start here -->
+        <section>
+            <div>
+                <div class="mt-20 flex flex-col justify-center items-center">
+                    <h2 class="text-2xl lg:text-5xl font-semibold">latest News</h2>
+                </div>
+                <div class="flex flex-col lg:flex-row justify-center items-center mt-12 gap-10 lg:gap-10 px-5 lg:px-0">
+                    <!-- card 1 -->
+                    <div class="card bg-base-100 w-96 shadow-xl">
+                        <figure>
+                            <img class="mt-10" src="./images/others/latest1.png" alt="Shoes" />
+                        </figure>
+                        <div class="card-body">
+                            <h2 class="card-title text-3xl font-semibold">Ducati XDIAVEL S-73</h2>
+                            <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Lacus, fermentum amet faucibus
+                                sed
+                                id nisi lectus at.
+                            </p>
+                            <div class="card-actions">
+                                <button class="btn btn-primary px-6 py-6 border-none outline-none">Read More</button>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- card 2 -->
+                    <div class="card bg-base-100 w-96 shadow-xl">
+                        <figure>
+                            <img class="mt-10" src="./images/others/latest2.png" alt="Shoes" />
+                        </figure>
+                        <div class="card-body">
+                            <h2 class="card-title text-3xl font-semibold">Ducati XDIAVEL S-73</h2>
+                            <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Lacus, fermentum amet faucibus
+                                sed
+                                id nisi lectus at.
+                            </p>
+                            <div class="card-actions">
+                                <button class="btn btn-primary px-6 py-6 border-none outline-none">Read More</button>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- card 3 -->
+                    <div class="card bg-base-100 w-96 shadow-xl">
+                        <figure>
+                            <img class="mt-10" src="./images/others/latest3.png" alt="Shoes" />
+                        </figure>
+                        <div class="card-body">
+                            <h2 class="card-title text-3xl font-semibold">Ducati XDIAVEL S-73</h2>
+                            <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Lacus, fermentum amet faucibus
+                                sed
+                                id nisi lectus at.
+                            </p>
+                            <div class="card-actions">
+                                <button class="btn btn-primary px-6 py-6 border-none outline-none">Read More</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Happy Clients section start here -->
+        <section>
+            <div>
+                <div class="mt-20 flex flex-col justify-center items-center">
+                    <h2 class="text-2xl lg:text-5xl font-semibold">Happy Clients says</h2>
+                </div>
+                <div class="w-11/12 mx-auto justify-items-center grid lg:grid-cols-4 sm:grid-cols-1 mt-20 gap-5 lg:gap-0 ">
+                    <!-- card 1 -->
+                    <div class="card bg-base-100 w-80 shadow-2xl flex justify-center items-center">
+                        <div class="avatar">
+                            <div class="ring-primary ring-offset-base-100 w-24 rounded-full ring-2 ring-offset-2 mt-10">
+                                <img class="w-fit" src="./images/others/user-1.png" />
+                            </div>
+                        </div>
+                        <div class="card-body px-8 py-10 text-center">
+                            <p>Slate helps you see how
+                                many more days you need
+                                to work to reach your financial
+                                goal for the month and year.
+                            </p>
+                            <p class="text-orange-600">
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                            </p>
+                            <small class="font-bold">Regina Miles</small>
+                            <h6 class="font-bold">Banker</h6>
+                        </div>
+                    </div>
+                    <!-- card 2 -->
+                    <div class="card bg-base-100 w-80 shadow-2xl flex justify-center items-center">
+                        <div class="avatar">
+                            <div class="ring-primary ring-offset-base-100 w-24 rounded-full ring-2 ring-offset-2 mt-10">
+                                <img class="w-fit" src="./images/others/user-2.png" />
+                            </div>
+                        </div>
+                        <div class="card-body px-8 py-10 text-center">
+                            <p>Slate helps you see how
+                                many more days you need
+                                to work to reach your financial
+                                goal for the month and year.
+                            </p>
+                            <p class="text-orange-600">
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                            </p>
+                            <small class="font-bold">Regina Miles</small>
+                            <h6 class="font-bold">Banker</h6>
+                        </div>
+                    </div>
+                    <!-- card 3 -->
+                    <div class="card bg-base-100 w-80 shadow-2xl flex justify-center items-center">
+                        <div class="avatar">
+                            <div class="ring-primary ring-offset-base-100 w-24 rounded-full ring-2 ring-offset-2 mt-10">
+                                <img class="w-fit" src="./images/others/user-3.png" />
+                            </div>
+                        </div>
+                        <div class="card-body px-8 py-10 text-center">
+                            <p>Slate helps you see how
+                                many more days you need
+                                to work to reach your financial
+                                goal for the month and year.
+                            </p>
+                            <p class="text-orange-600">
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                            </p>
+                            <small class="font-bold">Regina Miles</small>
+                            <h6 class="font-bold">Banker</h6>
+                        </div>
+                    </div>
+                    <!-- card 4 -->
+                    <div class="card bg-base-100 w-80 shadow-2xl flex justify-center items-center">
+                        <div class="avatar">
+                            <div class="ring-primary ring-offset-base-100 w-24 rounded-full ring-2 ring-offset-2 mt-10">
+                                <img class="w-fit" src="./images/others/user-1.png" />
+                            </div>
+                        </div>
+                        <div class="card-body px-8 py-10 text-center">
+                            <p>Slate helps you see how
+                                many more days you need
+                                to work to reach your financial
+                                goal for the month and year.
+                            </p>
+                            <p class="text-orange-600">
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                            </p>
+                            <small class="font-bold">Regina Miles</small>
+                            <h6 class="font-bold">Banker</h6>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+    </main>
+    <!-- footer section -->
+    <footer></footer>
+
+</body>
+
+</html>
